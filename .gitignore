@@ -1,0 +1,13 @@
+/target
+/RepeatMasker
+/rmblast-*
+/bin
+/.venv
+*.out
+*.masked
+*.dat
+*.log
+/out_*
+/rm_*
+/squelch_out
+/soft_out

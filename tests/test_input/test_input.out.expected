@@ -1,0 +1,6 @@
+   SW   perc perc perc  query     position in query    matching     repeat          position in repeat
+score   div. del. ins.  sequence  begin end   (left)   repeat       class/family  begin  end    (left)  ID
+
+ 2760    0.0  0.0  0.0  test_seq     75   381   (78) + AluYa5       SINE/Alu           1    307    (0)   1  
+   21    0.0  0.0  0.0  test_seq    382   401   (58) + (GATC)n      Simple_repeat      1     21    (0)   2  
+   33    0.0  0.0  8.7  test_seq    402   451    (8) + (GTCGTAGCT)n Simple_repeat      1     46    (0)   3  
